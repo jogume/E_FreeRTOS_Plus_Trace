@@ -6,11 +6,11 @@
 ###############################################################################
 
 #------------------------- Module information --------------------------------#
-MODULE_NAME            = E_FreeRTOS_Plus_Trace
-MODULE_PATH            = .:kernelports/FreeRTOS
-MODULE_HEADER_PATH     = include:kernelports/FreeRTOS/include
-MODULE_STATUS          = public
-PRE_COMPILE_VARIANT    = default
+MODULE_NAME             = E_FreeRTOS_Plus_Trace
+MODULE_SOURCES_PATH     = .:kernelports/FreeRTOS
+CC_INCLUDE_PRIVATE_PATH = include:kernelports/FreeRTOS/include
+MODULE_STATUS           = public
+PRE_COMPILE_VARIANT     = default
 
 #---------------------------------------------------------------------------------------------------------------------------#
 # Objects - Trace Recorder files
